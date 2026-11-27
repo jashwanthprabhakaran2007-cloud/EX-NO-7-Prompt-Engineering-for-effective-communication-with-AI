@@ -78,5 +78,13 @@ FOR DOCUMENTS
 •	Cost-effective optimization: Adjusting prompts is the fastest and cheapest way to improve output quality without retraining models.
 •	Advanced techniques: Methods like chain-of-thought and role assignments help guide logical reasoning and formatting
 
+<img width="932" height="827" alt="image" src="https://github.com/user-attachments/assets/57bb7c8a-7ed4-4edb-9d82-f43ddd34c5f7" />
+
+<img width="1057" height="645" alt="image" src="https://github.com/user-attachments/assets/92c3b571-8d68-406c-a44e-38ecfcd5fba8" />
+
+<img width="947" height="837" alt="image" src="https://github.com/user-attachments/assets/872215b7-18f9-4309-bd41-e5ccd4e275e6" />
+
+<img width="810" height="652" alt="image" src="https://github.com/user-attachments/assets/745f4e4b-8f34-4ad5-96bf-1972d4cd428d" />
+
 ## CONCLUSION
 In conclusion, prompt engineering serves as the essential communication bridge that bridges human intent and machine understanding to maximize the performance of artificial intelligence. Prompt engineering is important because it directly controls the quality, accuracy, and relevance of outputs from artificial intelligence. Traditional prompt engineering is largely obsolete, but the core discipline has evolved into context engineering and system architecture design. 
